@@ -2596,7 +2596,7 @@
           <a
             id="substack-profile-link"
             class="substack-link-pill"
-            href="https://substack.com/@conventuscado120895"
+            href="https://substack.com/@blinkingmachines"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -3116,9 +3116,9 @@
         }
       ],
       substack: {
-        handle: 'conventuscado120895',
-        publicationUrl: 'https://substack.com/@conventuscado120895',
-        rssFeedUrl: 'https://conventuscado120895.substack.com/feed',
+        handle: 'blinkingmachines',
+        publicationUrl: 'https://substack.com/@blinkingmachines',
+        rssFeedUrl: 'https://blinkingmachines.substack.com/feed',
         autoSync: true,
         pinnedTitles: []
       },
@@ -4238,8 +4238,8 @@
       blogsListContainerEl.innerHTML = '';
 
       if (SITE_CONFIG.blogs.length === 0) {
-        const pubUrl = SITE_CONFIG.substack?.publicationUrl || 'https://substack.com/@conventuscado120895';
-        const handle = SITE_CONFIG.substack?.handle || 'conventuscado120895';
+        const pubUrl = SITE_CONFIG.substack?.publicationUrl || 'https://substack.com/@blinkingmachines';
+        const handle = SITE_CONFIG.substack?.handle || 'blinkingmachines';
         blogsListContainerEl.innerHTML = `
           <div class="blog-post-card">
             <div class="blog-card-meta"><span>Substack Feed</span><span>0 Posts</span></div>
@@ -4315,7 +4315,7 @@
         if (b.type === 'quote') return `<blockquote>${b.text}</blockquote>`;
         return `<p>${b.text}</p>`;
       }).join('');
-      const postUrl = activePost.substackUrl || SITE_CONFIG.substack?.publicationUrl || 'https://substack.com/@conventuscado120895';
+      const postUrl = activePost.substackUrl || SITE_CONFIG.substack?.publicationUrl || 'https://substack.com/@blinkingmachines';
 
       blogReaderPaneEl.innerHTML = `
         <div class="reader-content-swap">
